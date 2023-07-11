@@ -1,9 +1,9 @@
 DAY 2: 
-Condensed Notes:
-Agile Methodology:
---> type of project management process which breaks down projects into phases and puts heavy emphasis on collaboration and improvement within teams (v.popular)
---> originates from the Manifesto for Agile Software Development which are a set of values that define how to carry out agile ideals like "Customer collaboration... Responding to Change" etc.
---> although it was originally intended to be used for uncovering better ways of developing software, the practices are actually used by others outside the software world (no one really planned for that to happen)
+//Condensed Notes:
+//Agile Methodology:
+//--> type of project management process which breaks down projects into phases and puts heavy emphasis on collaboration and improvement within teams (v.popular)
+//--> originates from the Manifesto for Agile Software Development which are a set of values that define how to carry out agile ideals like "Customer collaboration... Responding to Change" etc.
+//--> although it was originally intended to be used for uncovering better ways of developing software, the practices are actually used by others outside the software world (no one really planned for that to happen)
 
 Agile vs Waterfall:
 --> WATERFALL is essentially a project management approach that has less feedback loops and is linear in a sense that there are clear and defined phases that must be completed in a certain order so it can be approved and then move on to the next stage
