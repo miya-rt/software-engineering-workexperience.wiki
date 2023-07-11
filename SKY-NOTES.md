@@ -22,3 +22,10 @@ KOTLIN KEY NOTES:
 --> difference between lists and sets is that lists are indexed and ordered whereas sets are unique and unordered (can also have repeats of variables but when the set is outputted the duplicate is dropped)  
 --> to make a mutable set read only use "Set<>"  
 --> a map in Kotlin is basically a dictionary in python with a unique key and only one value pair  
+--> in maps add is ".put" and remove is ".remove"  
+--> Kotlin syntax breakdown:  
+EXAMPLE 1: ${greenNumbers.count()}  
+$ is used to call the variable within a print statement  
+{} used when something like .count() is used (probs to separate)  
+greenNumbers is the list of numbers, auto set to Int  
+.count() is used to count the total amount of variables in a list  
