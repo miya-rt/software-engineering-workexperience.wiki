@@ -1,9 +1,9 @@
 DAY 2: 
-//Condensed Notes:
-//Agile Methodology:
-//--> type of project management process which breaks down projects into phases and puts heavy emphasis on collaboration and improvement within teams (v.popular)
-//--> originates from the Manifesto for Agile Software Development which are a set of values that define how to carry out agile ideals like "Customer collaboration... Responding to Change" etc.
-//--> although it was originally intended to be used for uncovering better ways of developing software, the practices are actually used by others outside the software world (no one really planned for that to happen)
+//Condensed Notes:  
+//Agile Methodology:  
+//--> type of project management process which breaks down projects into phases and puts heavy emphasis on collaboration and improvement within teams (v.popular)  
+//--> originates from the Manifesto for Agile Software Development which are a set of values that define how to carry out agile ideals like "Customer collaboration... Responding to Change" etc.  
+//--> although it was originally intended to be used for uncovering better ways of developing software, the practices are actually used by others outside the software world (no one really planned for that to happen)  
 
 Agile vs Waterfall:
 --> WATERFALL is essentially a project management approach that has less feedback loops and is linear in a sense that there are clear and defined phases that must be completed in a certain order so it can be approved and then move on to the next stage
@@ -13,3 +13,12 @@ Agile vs Waterfall:
 
 Kanban boards:
 --> helps visualize tasks that exist within a project or team and it has columns which are usually titled "Today" or "Doing" or "Done" to show the progress of a task within a project
+
+KOTLIN KEY NOTES:
+--> Mutable means read and write 
+--> Double is like Float but with more space for decimal places
+--> Use val rather than var since "var" is a mutable variable
+--> Casting is when there is a change in the data type of the contents of a variable e.g; when a mutuable list is casted into a read only list using "List" instead of "MutableList" to define what type of list it is
+--> difference between lists and sets is that lists are indexed and ordered whereas sets are unique and unordered (can also have repeats of variables but when the set is outputted the duplicate is dropped)
+--> to make a mutable set read only use "Set<>"
+--> a map in Kotlin is basically a dictionary in python with a unique key and only one value pair 
